@@ -1,0 +1,24 @@
+# Dart and Flutter generated files
+**/.dart_tool/
+**/.packages
+**/.pub/
+**/build/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+
+# IDE files
+**/.idea/
+**/*.iml
+.vscode/
+
+# Android generated files
+**/android/.gradle/
+**/android/local.properties
+**/android/key.properties
+
+# iOS generated files
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+
+# Logs
+*.log
