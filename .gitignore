@@ -2,7 +2,11 @@
 **/.dart_tool/
 **/.packages
 **/.pub/
+**/.pub-cache/
 **/build/
+**/coverage/
+
+# Flutter generated plugin files
 **/.flutter-plugins
 **/.flutter-plugins-dependencies
 
@@ -19,6 +23,9 @@
 # iOS generated files
 **/ios/Flutter/Generated.xcconfig
 **/ios/Flutter/flutter_export_environment.sh
+
+# Local machine configuration
+.DS_Store
 
 # Logs
 *.log
